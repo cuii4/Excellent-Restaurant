@@ -1,0 +1,192 @@
+/* ===== General ===== */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 0;
+  background: #fbf6e6;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+
+a {
+  color: #0a3d7a;
+}
+
+
+/* ===== Header ===== */
+header {
+  background: #9ccbea;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 4px solid #1f3a5f;
+}
+
+
+nav a {
+  margin-left: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #1f3a5f;
+}
+
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+/* ===== Main Content ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+
+h1 {
+  font-size: 36px;
+  color: #1f3a5f;
+}
+
+
+h2 {
+  font-size: 26px;
+  color: #1f3a5f;
+  border-bottom: 2px solid #9ccbea;
+  padding-bottom: 4px;
+}
+
+
+/* ===== Menu Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+
+th,
+td {
+  border: 1px solid #cfd8dc;
+  padding: 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+
+th {
+  background: #1f3a5f;
+  color: #fbf6e6;
+}
+
+
+table img {
+  display: block;
+  border-radius: 8px;
+}
+
+
+tbody tr:hover {
+  background: #f4f8fb;
+}
+
+
+/* ===== Forms ===== */
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+
+input {
+  width: 100%;
+  max-width: 350px;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #1f3a5f;
+  border-radius: 4px;
+}
+
+
+button {
+  margin-top: 20px;
+  padding: 12px 32px;
+  font-size: 18px;
+  font-weight: bold;
+  background: #1f3a5f;
+  color: #fbf6e6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+button:hover {
+  background: #0a3d7a;
+}
+
+
+/* ===== Login Card ===== */
+.login-card {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 28px 32px;
+  background: #ffffff;
+  border: 1px solid #d9e4ee;
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(31, 58, 95, 0.08);
+}
+
+
+.login-card h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+
+.login-card input {
+  max-width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+
+.login-card input:focus {
+  outline: none;
+  border-color: #0a3d7a;
+  box-shadow: 0 0 0 3px rgba(10, 61, 122, 0.14);
+}
+
+
+.login-card button {
+  width: 100%;
+  transition: background 0.2s, transform 0.1s;
+}
+
+
+.login-card button:active {
+  transform: scale(0.99);
+}
+
+
+/* ===== Footer ===== */
+footer {
+  background: #9ccbea;
+  padding: 16px 24px;
+  text-align: center;
+  border-top: 4px solid #1f3a5f;
+}
+
+
+footer a {
+  margin: 0 6px;
+}
+main > h1,
+body > h1 {
+  text-align: center;
+}
